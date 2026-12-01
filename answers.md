@@ -37,3 +37,31 @@ git status shows only answers.md, README.md and .gitignore which is a proof
 The files not to be tracked because they might contain passwords, API Keys, Tokens etc
 
 Commit did: saved 3 tracked files
+
+## Part 2, Task 1:
+
+Commands:
+mkdir -p ~/assignment/linux/data/reports ~assignment/linux/data/archive
+ls -R ~/assignment/linux
+cd ~/assignment/linux
+touch repprt.txt run.sh
+chmod 640 report.txt
+chmod 754 run.sh
+ls -l
+
+Output:
+/home/ummesalma/assignment/linux/data/archive:
+
+/home/ummesalma/assignment/linux/data/reports:
+ummesalma@DESKTOP-4IR262J:~/devops-assignment-1$ ls -l ~/assignment/linux
+total 4
+drwxr-xr-x 4 ummesalma ummesalma 4096 Dec  1 12:41 data
+-rw-r----- 1 ummesalma ummesalma    0 Dec  1 13:26 report.txt
+-rwxr-xr-- 1 ummesalma ummesalma    0 Dec  1 13:26 run.sh
+
+Explaination:
+mkdir: creates folder and any missing parent folders in one go without any error
+ls -R: it lists folders and all the content inside it level by level
+report.txt, 640: owner can read & write, group can only read and others have no access
+
+run.sh,754: owner can read, write and execute, group can read and execute and others can only read
