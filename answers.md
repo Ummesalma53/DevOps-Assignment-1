@@ -1,3 +1,4 @@
+
 ### Part 3, Task 2
 Commands:
 
@@ -65,3 +66,28 @@ ls -R: it lists folders and all the content inside it level by level
 report.txt, 640: owner can read & write, group can only read and others have no access
 
 run.sh,754: owner can read, write and execute, group can read and execute and others can only read
+
+
+Commands: 
+grep error server.log: picks the matching lines
+wc -l : counts the lines
+And : 5 ERROR lines and 2 WARN lines
+
+grep ERROR...| grep disk
+Chains two filters so only lines containing both words are shown
+ 
+
+
+Output:
+ummesalma@DESKTOP-4IR262J:~/devops-assignment-1$ cd ~/assignment/linux
+ummesalma@DESKTOP-4IR262J:~/assignment/linux$ printf 'INFO start\nERROR disk full\nINFO user login\nWARN slow response\nERROR timeout\nINFO user logout\nERROR disk full\nINFO backup done\nWARN memory high\nERROR timeout\nINFO restart\nERROR disk full\n' > server.log
+ummesalma@DESKTOP-4IR262J:~/assignment/linux$ grep ERROR server.log | wc -l
+5
+ummesalma@DESKTOP-4IR262J:~/assignment/linux$ grep WARN server.log | wc -l
+2
+ummesalma@DESKTOP-4IR262J:~/assignment/linux$ grep ERROR server.log | grep disk
+ERROR disk full
+ERROR disk full
+ERROR disk full
+
+
