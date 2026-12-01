@@ -91,3 +91,7 @@ ERROR disk full
 ERROR disk full
 
 
+Commands: 
+kill: sends SIGTERM(15), a polite request that lets the process clean up and exit.
+
+
